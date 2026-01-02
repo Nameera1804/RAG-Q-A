@@ -1,0 +1,19 @@
+#Environment and config
+python-dotenv
+
+#Core RAG
+langchain
+langchain-community
+langgraph
+
+#Vector store and math
+faiss-cpu
+numpy
+
+#Document loading and chunking
+pypdf
+unstructured
+tiktoken
+
+
+
